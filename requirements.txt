@@ -1,0 +1,27 @@
+# --- Core Framework ---
+# The main orchestration library for building LLM applications.
+langchain==0.3.0
+
+# The specific bridge that allows LangChain to talk to Ollama (your local LLM server).
+langchain-ollama==0.2.0
+
+# Contains third-party integrations (like the File Writer and basic tools).
+langchain-community==0.3.0
+
+# The modern bridge to use HuggingFace models locally for embeddings (replaces older deprecated imports).
+langchain-huggingface==0.1.0
+
+# --- Tools & Search ---
+# A free, keyless search library that allows the agent to access the live internet.
+duckduckgo-search==6.2.13
+
+# --- Vector Store & Embeddings (Local) ---
+# A high-performance library for searching through local text data (The "Memory" of your agent).
+faiss-cpu==1.8.0.post1
+
+# Downloads and runs small AI models that turn text into numbers (vectors) for the retrieval tool.
+sentence-transformers==3.1.1
+
+# --- Utility ---
+# Manages configuration and environment variables (standard practice for production apps).
+python-dotenv==1.0.1
